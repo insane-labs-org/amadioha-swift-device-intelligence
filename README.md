@@ -24,9 +24,11 @@ IP geo / ASN / VPN enrichment is **server-side** (integrated engine). This SDK o
 
 ```swift
 dependencies: [
-  .package(url: "https://github.com/<org>/amadioha-swift-device-intelligence.git", from: "0.1.0")
+  .package(url: "https://github.com/insane-labs-org/amadioha-swift-device-intelligence.git", from: "0.1.0")
 ]
 ```
+
+In Xcode: **File → Add Package Dependencies…** → paste the same URL → add product `AmadiohaDeviceIntelligence`.
 
 ## Usage
 
