@@ -38,12 +38,15 @@ import AmadiohaDeviceIntelligence
 // App launch
 AmadiohaDeviceIntelligence.start()
 
-// Before /get-risk
+// Before POST /api/v1/get-risk (same request — no separate store API)
 let signals = AmadiohaDeviceIntelligence.collect()
 var body: [String: Any] = [ /* transaction fields */ ]
 body["device"] = signals.asDictionary()
-// or flatten: body.merge(signals.asDictionary()) { _, new in new }
+body["device_id"] = signals.deviceId
+body["device_type"] = signals.deviceType
 ```
+
+Integrated Amadioha accepts the nested `device` object, upserts `customer_devices`, and returns `device` + `network` on the risk response.
 
 ## Native contract parity
 
