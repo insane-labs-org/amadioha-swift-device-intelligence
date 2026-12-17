@@ -1,0 +1,1 @@
+# amadioha-swift-device-intelligence
